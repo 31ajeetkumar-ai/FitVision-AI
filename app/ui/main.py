@@ -12,7 +12,10 @@ import time
 import cv2
 import streamlit as st
 import plotly.express as px
+import sys
+from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from app.database.db import create_all_tables, get_session
 from app.workouts.exercise_library import seed_exercises
 from app.auth.auth_service import register_user, login_user, AuthError
